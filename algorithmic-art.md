@@ -1,0 +1,1 @@
+The kind of algorithmic art would be a spinning box type of art.
